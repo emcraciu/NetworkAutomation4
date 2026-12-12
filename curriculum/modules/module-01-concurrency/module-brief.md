@@ -1,8 +1,8 @@
 # Module 1: Concurrency for network automation (conditional full module)
 
-> Status: ready for review
+> Status: approved
 > Scheduled duration: 3 hours (180 minutes)
-> Owner approval: pending — course-owner PR review (owner decisions of 2026-11-21 are settled)
+> Owner approval: approved — owner chat approval 2026-11-21 (changes approved); PR record to be referenced here
 
 ## Purpose and course alignment
 

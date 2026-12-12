@@ -1,8 +1,8 @@
 # Module 4: Console bootstrap and SSH automation
 
-> Status: ready for review  
+> Status: approved
 > Scheduled duration: 3 hours (180 minutes)  
-> Owner approval: pending — course owner PR review (owner decisions of 2026-11-21)
+> Owner approval: approved — owner chat approval 2026-11-21 (changes approved); PR record to be referenced here
 
 ## Purpose and course alignment
 

@@ -47,8 +47,10 @@ have not yet been approved.
 The previous projects have been reviewed and the course outcomes and project
 constraints have been captured. All 12 candidate module briefs have been
 researched and audited for completeness (template sections, 180-minute session
-plans, dependencies, and final-project requirement mapping) and are marked
-*ready for review*. The next step is course-owner approval of the briefs via
-pull request; only after approval are lessons, labs, and solutions produced.
+plans, dependencies, and final-project requirement mapping) and were
+**approved by the course owner on 2026-11-21**. The next step is lesson, lab,
+and starter-code implementation for the approved modules, starting with
+Module 2 (GNS3 API), with Module 1 (concurrency) conditional on the owner's
+placement assessment.
 See [`docs/course-outline.md`](docs/course-outline.md) and
 [`docs/authoring/module-research-playbook.md`](docs/authoring/module-research-playbook.md).
