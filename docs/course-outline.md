@@ -144,9 +144,9 @@ with the optional Module 12. All variants are within the 21–39 scheduled-hour
 - [x] Exact platform/image versions, APIs, and access assumptions are verified
       (owner-confirmed 2026-11-21 + Cisco/GNS3 docs; see
       `research/device-protocol-support.md`; on-device validation tracked as a risk).
-- [ ] Each proposed module has a researched brief and explicit prerequisites.
-- [ ] The order follows dependencies and avoids unnecessary Python repetition.
-- [ ] Each session has a feasible three-hour activity plan.
+- [x] Each proposed module has a researched brief and explicit prerequisites (all 12 briefs present under `curriculum/modules/`, each with the full template, sources, and prerequisites; owner approval still pending via PR review).
+- [x] The order follows dependencies and avoids unnecessary Python repetition (dependency chains checked across briefs; only targeted refreshers in Module 3).
+- [x] Each session has a feasible three-hour activity plan (all 12 session plans verified to total exactly 180 minutes including break and wrap-up).
 - [ ] Final-project checklist, PR review threshold, and presentation logistics
       are operationally defined (draft ready: `docs/final-project-requirements.md`,
       pending owner approval).

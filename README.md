@@ -45,7 +45,10 @@ have not yet been approved.
 ## Status
 
 The previous projects have been reviewed and the course outcomes and project
-constraints have been captured. The next step is to research and approve
-module briefs before producing lessons, labs, or solutions. See
-[`docs/course-outline.md`](docs/course-outline.md) and
+constraints have been captured. All 12 candidate module briefs have been
+researched and audited for completeness (template sections, 180-minute session
+plans, dependencies, and final-project requirement mapping) and are marked
+*ready for review*. The next step is course-owner approval of the briefs via
+pull request; only after approval are lessons, labs, and solutions produced.
+See [`docs/course-outline.md`](docs/course-outline.md) and
 [`docs/authoring/module-research-playbook.md`](docs/authoring/module-research-playbook.md).
