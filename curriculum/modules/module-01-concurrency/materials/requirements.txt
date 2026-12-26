@@ -1,0 +1,9 @@
+# Module 1 — Concurrency for network automation
+# Python 3.11+ required. Install ONLY inside the course venv
+# (./setup_venv.sh or .\setup_venv.ps1) — never into the system Python.
+# Pins updated 2026-12-12 to versions with cp311-cp314 wheels;
+# re-verify against the lab server before each course run.
+netmiko==4.8.0
+paramiko==5.1.0
+PyYAML==6.0.4
+aiohttp==3.14.5

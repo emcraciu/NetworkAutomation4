@@ -1,0 +1,18 @@
+# Module 1 lab inventory — EXAMPLE ONLY, synthetic values.
+# Copy to inventory.yaml and fill in your lab's real values.
+# NEVER put real credentials in this file: username/password come from
+# environment variables (LAB_SSH_USER / LAB_SSH_PASS).
+nodes:
+  - name: csr1
+    host: 10.10.10.11          # mgmt IP of the GNS3 node
+    loopback: 1.1.1.1
+  - name: csr2
+    host: 10.10.10.12
+    loopback: 2.2.2.2
+  - name: csr3
+    host: 10.10.10.13
+    loopback: 3.3.3.3
+settings:
+  ssh_port: 22
+  command_timeout: 30          # seconds per SSH command
+  connect_timeout: 10          # seconds to establish SSH

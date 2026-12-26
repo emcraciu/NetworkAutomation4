@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+# Student-local inventory may contain real lab host details; never commit.
+inventory.yaml
+# Student run logs with real host details:
+run-log*.txt
+# Course virtual environment (created by setup_venv.sh / setup_venv.ps1):
+.venv/
+venv/
